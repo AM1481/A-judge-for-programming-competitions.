@@ -30,11 +30,16 @@ class JudgeSystem:
         minute = int((moment - start).total_seconds() // 60)
         return max(0, min(minute, contest["duration"]))
 
-    def scoreboard(self, contest_id, viewer):
-        """Ranked ICPC scoreboard as ``viewer`` is allowed to see it."""
+    def get_contest(self, contest_id):
+        """Return the contest, or raise JudgeError if the id is unknown."""
         contest = self.state["contests"].get(contest_id)
         if contest is None:
             raise JudgeError("unknown contest: " + str(contest_id))
+        return contest
+
+    def scoreboard(self, contest_id, viewer):
+        """Ranked ICPC scoreboard as ``viewer`` is allowed to see it."""
+        contest = self.get_contest(contest_id)
         role = self.role_of(viewer)
         entries = []
         for team in contest["teams"]:
@@ -64,7 +69,7 @@ class JudgeSystem:
         return rank_leaderboard(entries)
 
     def problem_statistics(self, contest_id):
-        contest = self.state["contests"][contest_id]
+        contest = self.get_contest(contest_id)
         total_teams = len(contest["teams"])
         rows = []
         for problem_id in contest["problems"]:
@@ -82,7 +87,7 @@ class JudgeSystem:
     def publish_results(self, admin, contest_id):
         if self.role_of(admin) != "admin":
             raise JudgeError("only an admin can publish results")
-        self.state["contests"][contest_id]["results_published"] = True
+        self.get_contest(contest_id)["results_published"] = True
 
     def export_csv(self, contest_id, file_path):
         rows = self.scoreboard(contest_id, self._any_admin())   # full, unfrozen results
@@ -105,6 +110,8 @@ class JudgeSystem:
         return sorted(os.listdir(self.backup_dir))
 
     def restore(self, backup_name):
+        if os.path.basename(backup_name) != backup_name:
+            raise JudgeError("give only the backup file name, not a path")
         restore_backup(os.path.join(self.backup_dir, backup_name), self.data_file)
         self.state = load_state(self.data_file)
 

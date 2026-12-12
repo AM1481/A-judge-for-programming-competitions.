@@ -198,7 +198,7 @@ def contestant_menu(system, username):
         try:
             contestant_action(system, username, choice)
             system.save()
-        except (JudgeError, StorageError, ValueError, OSError) as error:
+        except (JudgeError, StorageError, ValueError, OSError, KeyError) as error:
             print("Error:", error)
 
 
@@ -236,7 +236,7 @@ def contestant_action(system, username, choice):
         show_table(system.scoreboard(pick_contest(system), username),
                    ("rank", "team", "solved", "penalty", "points"))
     elif choice == "9":
-        for note in state["contests"][pick_contest(system)]["announcements"]:
+        for note in system.get_contest(pick_contest(system))["announcements"]:
             print("  [%s] %s: %s" % (note["time"], note["author"], note["message"]))
     elif choice == "10":
         users.change_password(state, username, ask("Old password: "), ask("New password: "))
@@ -254,8 +254,8 @@ def main():
     print("Judge System for Programming Competitions")
     while True:
         print("\n1 Register   2 Login   3 Load demo data   0 Exit")
-        choice = ask("> ")
         try:
+            choice = ask("> ")
             if choice == "1":
                 users.register_user(system.state, ask("Username: "), ask("Password: "))
                 system.save()
@@ -274,9 +274,13 @@ def main():
                 system.save()
                 print("Goodbye")
                 return
-        except JudgeError as error:
+        except (JudgeError, StorageError) as error:
             system.save()
             print("Error:", error)
+        except (EOFError, KeyboardInterrupt):
+            system.save()
+            print("\nGoodbye")
+            return
 
 
 if __name__ == "__main__":
