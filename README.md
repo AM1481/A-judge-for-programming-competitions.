@@ -4,6 +4,8 @@ A backend judge system with a text menu: user accounts and teams, contests and p
 submitting and automatically judging Python solutions, ICPC-style scoreboard with freeze,
 statistics, CSV export and backups. Data is kept in a JSON text file (no database, no GUI).
 
+GitHub: https://github.com/AM1481/A-judge-for-programming-competitions.
+
 ## Project layout
 
 ```
@@ -15,11 +17,15 @@ judge/                 application code
   storage.py           Member D  - save/load, CSV export, backup/restore (D1, D2, D7, D8)
   system.py            Group     - JudgeSystem facade used by the menu
 main.py                text menu (run this to use the system)
+check_member_a.py ...  quick manual checks, one per member (+ check_system.py)
 run_tests.py           runs every Member D test package with coverage
+make_evidence.py       re-runs all checks and tests and rebuilds evidence/
 kk123/test/blackbox/<technique>/   black-box tests  (rename kk123 to your username)
 kk123/test/whitebox/<technique>/   white-box tests, symbolic execution, concolic testing
 docs/user_stories.md   36 user stories + non-functional requirements
 docs/symbolic_execution.md  symbolic execution trees, path conditions, concolic iterations
+docs/sprints.md        sprint 1 and 2 backlogs, issue mapping, burndown, branching rules
+evidence/              outputs of every check and test run (start with EVIDENCE_GUIDE.md)
 ```
 
 ## 1. Unzip and open in PyCharm (Percy Gee lab or own computer)
@@ -77,3 +83,16 @@ In PyCharm you can also right-click any test folder and choose **Run 'Python tes
 
 ## 5. Renaming the username folder
 Right-click `kk123` and choose **Refactor → Rename**. Type your Leicester username (for example `ab123`). Nothing else needs to change.
+
+## 6. Rebuild all the evidence
+```
+python make_evidence.py
+```
+This re-runs the five check scripts, a scripted demo of the text menu and all ten
+test packages with coverage, and rewrites the files in `evidence/`
+(see `evidence/EVIDENCE_GUIDE.md`). It needs `coverage` installed.
+
+## 7. Sprints and user stories
+The user stories, owners and story points are in `docs/user_stories.md`. Sprint 1 and
+Sprint 2 (backlog, function paths, linked issues and branches, burndown) are in
+`docs/sprints.md`.
