@@ -64,6 +64,13 @@ print("C7 same code again is duplicate:",
       submissions.detect_duplicate(state, "Alpha", pid, "a, b = map(int, input().split())\nprint(a + b)\n\n"))
 print("C7 new code is duplicate:", submissions.detect_duplicate(state, "Alpha", pid, "print(99)"))
 
+hidden_test = state["problems"][pid]["test_cases"][1]
+hidden_test["output"] = "31\n"          # a judge typed the hidden answer wrongly
+print("C8 verdicts changed by the wrong test (S1 AC -> WA):",
+      submissions.rejudge_problem(state, "admin", pid))
+hidden_test["output"] = "30\n"          # the judge fixes it and rejudges
+print("C8 verdicts changed after fixing it (S1 WA -> AC):",
+      submissions.rejudge_problem(state, "admin", pid))
 contests.add_test_case(state, "admin", pid, "0 0\n", "0\n", False)
 print("C8 verdicts changed after adding a test:", submissions.rejudge_problem(state, "admin", pid))
 expect_error("C8 contestant cannot rejudge", submissions.rejudge_problem, state, "alice", pid)
