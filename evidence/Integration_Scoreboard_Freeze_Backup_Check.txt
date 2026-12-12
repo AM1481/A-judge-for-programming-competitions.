@@ -1,0 +1,9 @@
+Scoreboard for contestant (freeze hides Bravo): [(1, 'Alpha', 1, 40, 100.0), (2, 'Bravo', 0, 0, 0.0)]
+Scoreboard for admin (sees everything):      [(1, 'Alpha', 1, 40, 100.0), (2, 'Bravo', 1, 160, 100.0)]
+Scoreboard for contestant after publishing:  [(1, 'Alpha', 1, 40, 100.0), (2, 'Bravo', 1, 160, 100.0)]
+Problem statistics: [('Sum of Two', 3, 2, 'Easy')]
+CSV rows written: 2
+CSV file: rank,team,solved,penalty,points | 1,Alpha,1,40,100.0 | 2,Bravo,1,160,100.0
+Saved and reloaded users: ['admin', 'alice', 'carol']
+Users before restore: ['admin', 'alice', 'carol', 'mallory']
+Users after restore:  ['admin', 'alice', 'carol']

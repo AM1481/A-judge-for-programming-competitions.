@@ -1,0 +1,21 @@
+A2 weak password problems: ['at least 8 characters', 'an upper-case letter', 'a digit', 'a special character']
+A2 strong password problems: []
+A1 registered: admin
+A1 registered: alice
+A1 duplicate name -> username already taken
+A1 password stored as hash, not text: 293763cef3876fce ...
+A3 login role: contestant
+A4 wrong password 1 -> invalid username or password
+A4 wrong password 2 -> invalid username or password
+A4 wrong password 3 -> invalid password: account is now locked
+A4 locked even with right password -> account locked: ask an admin to unlock it
+A4 admin unlocks bob: True
+A5 password changed: True
+A3 login with new password: contestant
+A6 bob is now: judge
+A6 demote last admin -> cannot demote the last admin
+A7 team created: Alpha
+A8 members now: 2
+A8 non-captain adds -> only the captain can add members
+A9 captain left, new captain: bob
+A9 last member left, team deleted: None

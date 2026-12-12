@@ -1,0 +1,20 @@
+C1 valid submission belongs to team: Alpha
+C1 wrong language -> supported languages: python
+C1 contest not started -> the contest is not running
+C2 exact match: True
+C2 extra spaces ignored: True
+C2 float tolerance: True
+C3 correct program: AC
+C3 wrong answer: WA
+C3 runtime error: RE
+C3 time limit: TLE
+C4/C5 correct solution (id, verdict, score): ('S1', 'AC', 100.0)
+C4/C5 half right (id, verdict, score): ('S2', 'WA', 50.0)
+C4/C5 syntax error (id, verdict, score): ('S3', 'CE', 0.0)
+C6 seconds to wait 10s after last submit: 20
+C6 resubmit too fast -> please wait 20 more seconds before resubmitting
+C7 same code again is duplicate: True
+C7 new code is duplicate: False
+C8 verdicts changed after adding a test: 0
+C8 contestant cannot rejudge -> only judges and admins can rejudge
+C9 history newest first: [('S3', 'CE', 0, 3), ('S2', 'WA', 1, 3), ('S1', 'AC', 3, 3)]

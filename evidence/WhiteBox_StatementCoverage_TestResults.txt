@@ -1,0 +1,23 @@
+test_raises (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestDifficultyStatements.test_raises) ... ok
+test_returns (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestDifficultyStatements.test_returns) ... ok
+test_raises (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestPenaltyStatements.test_raises) ... ok
+test_wrong_then_ac_and_unsolved (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestPenaltyStatements.test_wrong_then_ac_and_unsolved) ... ok
+test_all_statements (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestRankStatements.test_all_statements) ... ok
+test_s1_raise_unknown_verdict (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestScoreStatements.test_s1_raise_unknown_verdict) ... ok
+test_s2_raise_total (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestScoreStatements.test_s2_raise_total) ... ok
+test_s3_raise_passed (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestScoreStatements.test_s3_raise_passed) ... ok
+test_s4_raise_points (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestScoreStatements.test_s4_raise_points) ... ok
+test_s5_return_ce (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestScoreStatements.test_s5_return_ce) ... ok
+test_s6_raise_ac_partial (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestScoreStatements.test_s6_raise_ac_partial) ... ok
+test_s7_return_full_and_partial (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestScoreStatements.test_s7_return_full_and_partial) ... ok
+test_backup_and_restore (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestStorageStatements.test_backup_and_restore) ... ok
+test_export (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestStorageStatements.test_export) ... ok
+test_load_state (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestStorageStatements.test_load_state) ... ok
+test_save_state (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestStorageStatements.test_save_state) ... ok
+test_raises (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestVisibilityStatements.test_raises) ... ok
+test_returns (kk123.test.whitebox.statement_coverage.test_statement_coverage.TestVisibilityStatements.test_returns) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.005s
+
+OK

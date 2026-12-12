@@ -1,0 +1,14 @@
+Type       Technique             Tests   Result  Coverage
+----------------------------------------------------------
+blackbox   category_partition       73     PASS    100.0%
+blackbox   boundary_value           72     PASS     92.5%
+blackbox   combinatorial            12     PASS     91.8%
+blackbox   random_testing           18     PASS     93.9%
+whitebox   statement_coverage       18     PASS     99.0%
+whitebox   branch_coverage          59     PASS    100.0%
+whitebox   condition_coverage       48     PASS     98.3%
+whitebox   path_coverage            69     PASS    100.0%
+whitebox   symbolic_execution       65     PASS    100.0%
+whitebox   concolic_testing          9     PASS    100.0%
+----------------------------------------------------------
+TOTAL / average coverage           443 ALL PASS     97.5%

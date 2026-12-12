@@ -1,0 +1,53 @@
+test_b2_all_false (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestDifficultyMCDC.test_b2_all_false) ... ok
+test_b2_c1_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestDifficultyMCDC.test_b2_c1_true) ... ok
+test_b2_c2_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestDifficultyMCDC.test_b2_c2_true) ... ok
+test_b2_c3_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestDifficultyMCDC.test_b2_c3_true) ... ok
+test_b4_all_false (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestDifficultyMCDC.test_b4_all_false) ... ok
+test_b4_c1_false_c2_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestDifficultyMCDC.test_b4_c1_false_c2_true) ... ok
+test_b4_c1_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestDifficultyMCDC.test_b4_c1_true) ... ok
+test_single_conditions (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestDifficultyMCDC.test_single_conditions) ... ok
+test_c1_F_c2_F_decision_F (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestPenaltyMCDC.test_c1_F_c2_F_decision_F) ... ok
+test_c1_F_c2_T_decision_T (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestPenaltyMCDC.test_c1_F_c2_T_decision_T) ... ok
+test_c1_T_decision_T (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestPenaltyMCDC.test_c1_T_decision_T) ... ok
+test_single_conditions (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestPenaltyMCDC.test_single_conditions) ... ok
+test_b1_and_b6 (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestRankMCDC.test_b1_and_b6) ... ok
+test_b3_all_false (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestRankMCDC.test_b3_all_false) ... ok
+test_b3_c1_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestRankMCDC.test_b3_c1_true) ... ok
+test_b3_c2_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestRankMCDC.test_b3_c2_true) ... ok
+test_b3_c3_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestRankMCDC.test_b3_c3_true) ... ok
+test_b4_c1_false_c2_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestRankMCDC.test_b4_c1_false_c2_true) ... ok
+test_b4_c1_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestRankMCDC.test_b4_c1_true) ... ok
+test_c1_F_c2_F_decision_F (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestScoreMCDC.test_c1_F_c2_F_decision_F) ... ok
+test_c1_F_c2_T_decision_T (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestScoreMCDC.test_c1_F_c2_T_decision_T) ... ok
+test_c1_T_decision_T (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestScoreMCDC.test_c1_T_decision_T) ... ok
+test_simple_decisions_both_ways (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestScoreMCDC.test_simple_decisions_both_ways) ... ok
+test_backup_conditions (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_backup_conditions) ... ok
+test_csv_b1_c1_false_c2_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_csv_b1_c1_false_c2_true) ... ok
+test_csv_b1_c1_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_csv_b1_c1_true) ... ok
+test_csv_b1_false_b5_c1_true_c2_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_csv_b1_false_b5_c1_true_c2_true) ... ok
+test_csv_b5_c1_false (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_csv_b5_c1_false) ... ok
+test_csv_b5_c1_true_c2_false (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_csv_b5_c1_true_c2_false) ... ok
+test_csv_single_conditions (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_csv_single_conditions) ... ok
+test_load_b4_all_false (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_load_b4_all_false) ... ok
+test_load_b4_c1_false_c2_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_load_b4_c1_false_c2_true) ... ok
+test_load_b4_c1_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_load_b4_c1_true) ... ok
+test_load_single_conditions (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_load_single_conditions) ... ok
+test_save_b2_all_false (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_save_b2_all_false) ... ok
+test_save_b2_c1_false_c2_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_save_b2_c1_false_c2_true) ... ok
+test_save_b2_c1_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_save_b2_c1_true) ... ok
+test_save_b4_c1_false (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_save_b4_c1_false) ... ok
+test_save_b4_c1_true_c2_false (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_save_b4_c1_true_c2_false) ... ok
+test_save_b4_c1_true_c2_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_save_b4_c1_true_c2_true) ... ok
+test_save_single_conditions (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestStorageMCDC.test_save_single_conditions) ... ok
+test_b2_all_false (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestVisibilityMCDC.test_b2_all_false) ... ok
+test_b2_c1_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestVisibilityMCDC.test_b2_c1_true) ... ok
+test_b2_c2_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestVisibilityMCDC.test_b2_c2_true) ... ok
+test_b3_all_false (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestVisibilityMCDC.test_b3_all_false) ... ok
+test_b3_c1_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestVisibilityMCDC.test_b3_c1_true) ... ok
+test_b3_c2_true (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestVisibilityMCDC.test_b3_c2_true) ... ok
+test_single_conditions (kk123.test.whitebox.condition_coverage.test_condition_coverage.TestVisibilityMCDC.test_single_conditions) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 0.007s
+
+OK

@@ -1,0 +1,10 @@
+D3 score (WA, 3 of 4 tests, 100 pts): 75.0
+D4 penalty (WA, CE, AC at minute 45): 65
+D5 ranking: [{'team': 'c', 'solved': 3, 'penalty': 90, 'rank': 1}, {'team': 'a', 'solved': 2, 'penalty': 50, 'rank': 2}, {'team': 'b', 'solved': 2, 'penalty': 50, 'rank': 2}]
+D6 visible during freeze: False
+D9 difficulty: Hard
+D1 saved chars: 131
+D2 loaded: {'contests': {}, 'problems': {}, 'submissions': {}, 'teams': {}, 'users': {}}
+D7 csv rows: 1
+D8 backups kept: ['judge_backup_20261212.json', 'judge_backup_20261213.json']
+D8 restored to: /var/folders/1f/kwbsdkzx0r386rt5h4hncbtr0000gn/T/tmpe5el17gg/data/judge_data.json

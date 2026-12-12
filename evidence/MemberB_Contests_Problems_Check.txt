@@ -1,0 +1,11 @@
+B1 contest created: C1
+B2 status: ['upcoming', 'running', 'frozen', 'ended']
+B3 problem created: P1
+B4 test cases: 2
+B5 new limits: 3
+B6 registered teams: 1
+B7 alice sees before start: []
+B7 alice sees tests during: [{'input': '1 2\n', 'output': '3\n', 'sample': True}]
+B9 announcements: 1
+B8 deleted: True
+Rule check (contestant cannot create contest): permission denied for role contestant

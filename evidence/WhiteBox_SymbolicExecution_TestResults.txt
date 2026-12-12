@@ -1,0 +1,135 @@
+test_difficulty_P1 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_difficulty_P1)
+difficulty P1: solved input (0, 0, 0, 0) -> <class 'ValueError'> ... ok
+test_difficulty_P2 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_difficulty_P2)
+difficulty P2: solved input (0, -1, 0, 4) -> <class 'ValueError'> ... ok
+test_difficulty_P3 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_difficulty_P3)
+difficulty P3: solved input (3, 2, 0, 4) -> <class 'ValueError'> ... ok
+test_difficulty_P4 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_difficulty_P4)
+difficulty P4: solved input (1, 2, 2, 4) -> <class 'ValueError'> ... ok
+test_difficulty_P5 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_difficulty_P5)
+difficulty P5: solved input (0, 0, 0, 4) -> 'Unattempted' ... ok
+test_difficulty_P6 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_difficulty_P6)
+difficulty P6: solved input (3, 5, 3, 4) -> 'Easy' ... ok
+test_difficulty_P7 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_difficulty_P7)
+difficulty P7: solved input (2, 5, 2, 4) -> 'Medium' ... ok
+test_difficulty_P8 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_difficulty_P8)
+difficulty P8: solved input (1, 5, 1, 4) -> 'Hard' ... ok
+test_difficulty_P9 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_difficulty_P9)
+difficulty P9: solved input (0, 5, 0, 4) -> 'Unsolved' ... ok
+test_penalty_P1 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_penalty_P1)
+penalty P1: solved input (['AC'], 0, 0, 20) -> <class 'ValueError'> ... ok
+test_penalty_P2 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_penalty_P2)
+penalty P2: solved input (['AC'], 0, 60, -1) -> <class 'ValueError'> ... ok
+test_penalty_P3 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_penalty_P3)
+penalty P3: solved input ([], 10, 60, 20) -> 0 ... ok
+test_penalty_P4 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_penalty_P4)
+penalty P4: solved input (['AC'], 70, 60, 20) -> <class 'ValueError'> ... ok
+test_penalty_P5 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_penalty_P5)
+penalty P5: solved input (['AC'], 10, 60, 20) -> 10 ... ok
+test_penalty_P6 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_penalty_P6)
+penalty P6: solved input (['CE'], 10, 60, 20) -> 0 ... ok
+test_penalty_P7 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_penalty_P7)
+penalty P7: solved input (['WA'], 10, 60, 20) -> 0 ... ok
+test_penalty_P8 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_penalty_P8)
+penalty P8: solved input (['WA', 'AC'], 10, 60, 20) -> 30 ... ok
+test_penalty_P9 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_penalty_P9)
+penalty P9: solved input (['CE', 'AC'], 10, 60, 20) -> 10 ... ok
+test_rank_P1 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_rank_P1)
+rank P1: solved input ([],) -> [] ... ok
+test_rank_P2 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_rank_P2)
+rank P2: solved input ([{'team': 'A'}],) -> <class 'ValueError'> ... ok
+test_rank_P3 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_rank_P3)
+rank P3: solved input ([{'team': 'A', 'solved': -1, 'penalty': 0}],) -> <class 'ValueError'> ... ok
+test_rank_P4 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_rank_P4)
+rank P4: solved input ([{'team': 'A', 'solved': 1, 'penalty': 5}],) -> [{'team': 'A', 'solved': 1, 'penalty': 5, 'rank': 1}] ... ok
+test_rank_P5 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_rank_P5)
+rank P5: solved input ([{'team': 'A', 'solved': 1, 'penalty': 5}, {'team': 'B', 'solved': 2, 'penalty': 9}],) -> [{'team': 'B', 'solved': 2, 'penalty': 9, 'rank': 1}, {'team': 'A', 'solved': 1, 'penalty': 5, 'rank': 2}] ... ok
+test_rank_P6 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_rank_P6)
+rank P6: solved input ([{'team': 'B', 'solved': 1, 'penalty': 5}, {'team': 'A', 'solved': 1, 'penalty': 5}],) -> [{'team': 'A', 'solved': 1, 'penalty': 5, 'rank': 1}, {'team': 'B', 'solved': 1, 'penalty': 5, 'rank': 1}] ... ok
+test_score_P1 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_score_P1)
+score P1: solved input ('OK', 1, 2, 10) -> <class 'ValueError'> ... ok
+test_score_P2 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_score_P2)
+score P2: solved input ('WA', 0, 0, 10) -> <class 'ValueError'> ... ok
+test_score_P3 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_score_P3)
+score P3: solved input ('WA', 3, 2, 10) -> <class 'ValueError'> ... ok
+test_score_P4 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_score_P4)
+score P4: solved input ('WA', 1, 2, 0) -> <class 'ValueError'> ... ok
+test_score_P5 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_score_P5)
+score P5: solved input ('CE', 1, 2, 10) -> 0.0 ... ok
+test_score_P6 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_score_P6)
+score P6: solved input ('AC', 1, 2, 10) -> <class 'ValueError'> ... ok
+test_score_P7 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_score_P7)
+score P7: solved input ('AC', 2, 2, 10) -> 10.0 ... ok
+test_score_P8 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_score_P8)
+score P8: solved input ('TLE', 1, 2, 10) -> 5.0 ... ok
+test_visible_P1 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_visible_P1)
+visible P1: solved input (0, 0, 0, 'admin', False) -> <class 'ValueError'> ... ok
+test_visible_P2 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_visible_P2)
+visible P2: solved input (0, 60, 70, 'admin', False) -> <class 'ValueError'> ... ok
+test_visible_P3 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_visible_P3)
+visible P3: solved input (61, 60, 10, 'admin', False) -> <class 'ValueError'> ... ok
+test_visible_P4 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_visible_P4)
+visible P4: solved input (55, 60, 10, 'admin', False) -> True ... ok
+test_visible_P5 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_visible_P5)
+visible P5: solved input (55, 60, 10, 'contestant', True) -> True ... ok
+test_visible_P6 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_visible_P6)
+visible P6: solved input (55, 60, 0, 'contestant', False) -> True ... ok
+test_visible_P7 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_visible_P7)
+visible P7: solved input (49, 60, 10, 'contestant', False) -> True ... ok
+test_visible_P8 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicScoring.test_visible_P8)
+visible P8: solved input (50, 60, 10, 'contestant', False) -> False ... ok
+test_backup_P1_not_X (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_backup_P1_not_X)
+PC: not X -> StorageError ... ok
+test_backup_P2_X_not_I (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_backup_P2_X_not_I)
+PC: X and not I -> ValueError ... ok
+test_backup_P3_I_not_Ts (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_backup_P3_I_not_Ts)
+PC: X and I and not Ts -> ValueError ... ok
+test_backup_P4_k_le_Mx (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_backup_P4_k_le_Mx)
+PC: X and I and Ts and k <= Mx -> nothing deleted ... ok
+test_backup_P5_k_eq_Mx_plus_1 (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_backup_P5_k_eq_Mx_plus_1)
+PC: X and I and Ts and k == Mx + 1 -> loop runs once, oldest deleted ... ok
+test_csv_P1_not_Csv (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_csv_P1_not_Csv)
+PC: not Csv -> ValueError ... ok
+test_csv_P2_Csv_not_Lst (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_csv_P2_Csv_not_Lst)
+PC: Csv and not Lst -> TypeError ... ok
+test_csv_P3_Lst_not_Cols (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_csv_P3_Lst_not_Cols)
+PC: Csv and Lst and n >= 1 and not Cols -> ValueError ... ok
+test_csv_P4_n0_H (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_csv_P4_n0_H)
+PC: Csv and Lst and n == 0 and not Dir and H -> 0 (header only) ... ok
+test_csv_P5_n1_Dir_notH (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_csv_P5_n1_Dir_notH)
+PC: Csv and Lst and n == 1 and Cols and Dir and not H -> 1 ... ok
+test_load_P1_not_X (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_load_P1_not_X)
+PC: not X -> empty_state() ... ok
+test_load_P2_X_B (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_load_P2_X_B)
+PC: X and B -> empty_state() ... ok
+test_load_P3_X_notB_notJ (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_load_P3_X_notB_notJ)
+PC: X and not B and not J -> StorageError ... ok
+test_load_P4_J_not_Dct (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_load_P4_J_not_Dct)
+PC: X and not B and J and not Dct -> StorageError ... ok
+test_load_P5_Dct_not_Ver (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_load_P5_Dct_not_Ver)
+PC: ... and Dct and not Ver -> StorageError ... ok
+test_load_P6_Ver_K_full (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_load_P6_Ver_K_full)
+PC: ... and Ver and K == all sections -> data unchanged ... ok
+test_load_P7_Ver_K_partial (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_load_P7_Ver_K_partial)
+PC: ... and Ver and K != all sections -> missing sections added ... ok
+test_restore_P1_not_X (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_restore_P1_not_X)
+PC: not X -> StorageError ... ok
+test_restore_P2_X_not_V (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_restore_P2_X_not_V)
+PC: X and not V -> StorageError ... ok
+test_restore_P3_X_V (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_restore_P3_X_V)
+PC: X and V -> target path returned ... ok
+test_save_P1_not_Dct (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_save_P1_not_Dct)
+PC: not Dct -> TypeError ... ok
+test_save_P2_Dct_not_Str (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_save_P2_Dct_not_Str)
+PC: Dct and not Str -> ValueError ... ok
+test_save_P3_Dct_Str_not_K (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_save_P3_Dct_Str_not_K)
+PC: Dct and Str and not K -> ValueError ... ok
+test_save_P4_Dct_Str_K_Dir (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_save_P4_Dct_Str_K_Dir)
+PC: Dct and Str and K and Dir -> folder created, len(text) > 0 ... ok
+test_save_P5_Dct_Str_K_not_Dir (kk123.test.whitebox.symbolic_execution.test_symbolic_execution.TestSymbolicStorage.test_save_P5_Dct_Str_K_not_Dir)
+PC: Dct and Str and K and not Dir -> file written ... ok
+
+----------------------------------------------------------------------
+Ran 65 tests in 0.008s
+
+OK

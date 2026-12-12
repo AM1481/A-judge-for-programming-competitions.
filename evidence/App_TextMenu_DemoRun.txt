@@ -1,0 +1,75 @@
+Judge System for Programming Competitions
+
+1 Register   2 Login   3 Load demo data   0 Exit
+> Demo loaded. Users: admin/Admin@123, judge1/Judge@123, alice|bob|carol/Pass@1234
+Contest C1 is running. Problems P1 and P2.
+
+1 Register   2 Login   3 Load demo data   0 Exit
+> Username: Password: 
+=== Contestant menu (alice, team: Alpha) ===
+1 Create team     2 Add team member   3 Remove team member
+4 Register team   5 View problems     6 Submit solution
+7 My submissions  8 Scoreboard        9 Announcements
+10 Change password                     0 Logout
+>   C1  Demo Contest  (running)
+Contest id: Problem id: Load code from a file path (f) or type it (t)? Type your Python code. Finish with a line containing only END
+S1: AC  (3/3 tests, 100.00 points)
+
+=== Contestant menu (alice, team: Alpha) ===
+1 Create team     2 Add team member   3 Remove team member
+4 Register team   5 View problems     6 Submit solution
+7 My submissions  8 Scoreboard        9 Announcements
+10 Change password                     0 Logout
+>   C1  Demo Contest  (running)
+Contest id:   rank | team | solved | penalty | points
+  1 | Alpha | 1 | 1 | 100.0
+  2 | Bravo | 0 | 0 | 0.0
+
+=== Contestant menu (alice, team: Alpha) ===
+1 Create team     2 Add team member   3 Remove team member
+4 Register team   5 View problems     6 Submit solution
+7 My submissions  8 Scoreboard        9 Announcements
+10 Change password                     0 Logout
+> 
+1 Register   2 Login   3 Load demo data   0 Exit
+> Username: Password: 
+=== Admin menu (admin) ===
+ 1 Create contest          2 Add problem          3 Add test case
+ 4 Update problem limits   5 Register team        6 List problems
+ 7 Delete problem          8 Post announcement    9 Scoreboard
+10 Problem statistics     11 Rejudge problem     12 All submissions
+13 Publish results        14 Export CSV          15 Backup data
+16 Restore backup         17 Change user role    18 Unlock account
+ 0 Logout
+>   C1  Demo Contest  (running)
+Contest id:   problem | title | attempts | accepted | solved_teams | difficulty
+  P1 | Sum of Two | 1 | 1 | 1 | Medium
+  P2 | Reverse Word | 0 | 0 | 0 | Unattempted
+
+=== Admin menu (admin) ===
+ 1 Create contest          2 Add problem          3 Add test case
+ 4 Update problem limits   5 Register team        6 List problems
+ 7 Delete problem          8 Post announcement    9 Scoreboard
+10 Problem statistics     11 Rejudge problem     12 All submissions
+13 Publish results        14 Export CSV          15 Backup data
+16 Restore backup         17 Change user role    18 Unlock account
+ 0 Logout
+>   C1  Demo Contest  (running)
+Contest id: CSV file name (e.g. results.csv): Rows written: 2
+
+=== Admin menu (admin) ===
+ 1 Create contest          2 Add problem          3 Add test case
+ 4 Update problem limits   5 Register team        6 List problems
+ 7 Delete problem          8 Post announcement    9 Scoreboard
+10 Problem statistics     11 Rejudge problem     12 All submissions
+13 Publish results        14 Export CSV          15 Backup data
+16 Restore backup         17 Change user role    18 Unlock account
+ 0 Logout
+> 
+1 Register   2 Login   3 Load demo data   0 Exit
+> Goodbye
+
+--- results.csv ---
+rank,team,solved,penalty,points
+1,Alpha,1,1,100.0
+2,Bravo,0,0,0.0

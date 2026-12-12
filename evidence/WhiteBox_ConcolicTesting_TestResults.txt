@@ -1,0 +1,14 @@
+test_calculate_penalty (kk123.test.whitebox.concolic_testing.test_concolic_testing.TestConcolicScoring.test_calculate_penalty) ... ok
+test_calculate_submission_score (kk123.test.whitebox.concolic_testing.test_concolic_testing.TestConcolicScoring.test_calculate_submission_score) ... ok
+test_classify_problem_difficulty (kk123.test.whitebox.concolic_testing.test_concolic_testing.TestConcolicScoring.test_classify_problem_difficulty) ... ok
+test_is_visible_on_scoreboard (kk123.test.whitebox.concolic_testing.test_concolic_testing.TestConcolicScoring.test_is_visible_on_scoreboard) ... ok
+test_rank_leaderboard (kk123.test.whitebox.concolic_testing.test_concolic_testing.TestConcolicScoring.test_rank_leaderboard) ... ok
+test_create_backup_and_restore (kk123.test.whitebox.concolic_testing.test_concolic_testing.TestConcolicStorage.test_create_backup_and_restore) ... ok
+test_export_results_csv (kk123.test.whitebox.concolic_testing.test_concolic_testing.TestConcolicStorage.test_export_results_csv) ... ok
+test_load_state (kk123.test.whitebox.concolic_testing.test_concolic_testing.TestConcolicStorage.test_load_state) ... ok
+test_save_state (kk123.test.whitebox.concolic_testing.test_concolic_testing.TestConcolicStorage.test_save_state) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.006s
+
+OK

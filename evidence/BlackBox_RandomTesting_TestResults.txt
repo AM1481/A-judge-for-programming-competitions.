@@ -1,0 +1,23 @@
+test_difficulty_invalid_random (kk123.test.blackbox.random_testing.test_random_testing.TestScoringRandom.test_difficulty_invalid_random) ... ok
+test_difficulty_properties (kk123.test.blackbox.random_testing.test_random_testing.TestScoringRandom.test_difficulty_properties) ... ok
+test_penalty_invalid_random (kk123.test.blackbox.random_testing.test_random_testing.TestScoringRandom.test_penalty_invalid_random) ... ok
+test_penalty_properties (kk123.test.blackbox.random_testing.test_random_testing.TestScoringRandom.test_penalty_properties) ... ok
+test_ranking_invalid_random (kk123.test.blackbox.random_testing.test_random_testing.TestScoringRandom.test_ranking_invalid_random) ... ok
+test_ranking_properties (kk123.test.blackbox.random_testing.test_random_testing.TestScoringRandom.test_ranking_properties) ... ok
+test_score_invalid_random (kk123.test.blackbox.random_testing.test_random_testing.TestScoringRandom.test_score_invalid_random) ... ok
+test_score_properties (kk123.test.blackbox.random_testing.test_random_testing.TestScoringRandom.test_score_properties) ... ok
+test_visibility_invalid_random (kk123.test.blackbox.random_testing.test_random_testing.TestScoringRandom.test_visibility_invalid_random) ... ok
+test_visibility_properties (kk123.test.blackbox.random_testing.test_random_testing.TestScoringRandom.test_visibility_properties) ... ok
+test_backup_invalid_random (kk123.test.blackbox.random_testing.test_random_testing.TestStorageRandom.test_backup_invalid_random) ... ok
+test_backup_never_exceeds_max (kk123.test.blackbox.random_testing.test_random_testing.TestStorageRandom.test_backup_never_exceeds_max) ... ok
+test_csv_invalid_random (kk123.test.blackbox.random_testing.test_random_testing.TestStorageRandom.test_csv_invalid_random) ... ok
+test_csv_row_count_random (kk123.test.blackbox.random_testing.test_random_testing.TestStorageRandom.test_csv_row_count_random) ... ok
+test_load_random_garbage (kk123.test.blackbox.random_testing.test_random_testing.TestStorageRandom.test_load_random_garbage) ... ok
+test_load_random_missing_sections (kk123.test.blackbox.random_testing.test_random_testing.TestStorageRandom.test_load_random_missing_sections) ... ok
+test_save_load_round_trip (kk123.test.blackbox.random_testing.test_random_testing.TestStorageRandom.test_save_load_round_trip) ... ok
+test_save_random_invalid (kk123.test.blackbox.random_testing.test_random_testing.TestStorageRandom.test_save_random_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.113s
+
+OK
